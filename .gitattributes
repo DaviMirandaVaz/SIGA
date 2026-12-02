@@ -1,0 +1,7 @@
+# Mark vendored CSS libraries and duplicated static copies so GitHub detects Java accurately
+*.min.css linguist-vendored
+*.min.js linguist-vendored
+html/** linguist-vendored
+css/** linguist-vendored
+javascript/** linguist-vendored
+java/gestao-cafe/src/main/resources/static/** linguist-vendored
